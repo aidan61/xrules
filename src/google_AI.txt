@@ -1,0 +1,53 @@
+# > Google Authentication
+DOMAIN,accounts.google.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN,accounts.google.co.uk
+DOMAIN,auth.cloud.google
+DOMAIN,sts.googleapis.com
+
+# > Google API
+DOMAIN,www.googleapis.com
+DOMAIN,cloudresourcemanager.googleapis.com
+DOMAIN-SUFFIX,clients6.google.com
+
+# > Google Static Resources
+DOMAIN,www.gstatic.com
+DOMAIN,ssl.gstatic.com
+DOMAIN,fonts.gstatic.com
+DOMAIN,fonts.googleapis.com
+
+# > Google User Content
+DOMAIN,lh3.googleusercontent.com
+DOMAIN,lh4.googleusercontent.com
+DOMAIN,lh5.googleusercontent.com
+DOMAIN,lh6.googleusercontent.com
+
+# > Google Cloud Storage
+DOMAIN,storage.googleapis.com
+
+# > Google Authentication
+DOMAIN,accounts.google.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN,accounts.google.co.uk
+DOMAIN,auth.cloud.google
+DOMAIN,sts.googleapis.com
+
+# > Google API
+DOMAIN,www.googleapis.com
+DOMAIN,cloudresourcemanager.googleapis.com
+DOMAIN-SUFFIX,clients6.google.com
+
+# > Google Static Resources
+DOMAIN,www.gstatic.com
+DOMAIN,ssl.gstatic.com
+DOMAIN,fonts.gstatic.com
+DOMAIN,fonts.googleapis.com
+
+# > Google User Content
+DOMAIN,lh3.googleusercontent.com
+DOMAIN,lh4.googleusercontent.com
+DOMAIN,lh5.googleusercontent.com
+DOMAIN,lh6.googleusercontent.com
+
+# > Google Cloud Storage
+DOMAIN,storage.googleapis.com
